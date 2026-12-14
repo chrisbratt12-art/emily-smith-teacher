@@ -5,16 +5,16 @@ A single-page site for supply bookings. Everything lives in this folder:
 | File | What it is |
 | --- | --- |
 | `index.html` | The whole page (text, styles and the small booking-message script) |
-| `photo.png` | Emily's portrait in the hero |
-| `banner.png` | Classroom strip under "About me"; also the social sharing image |
+| `photo.jpg` | Emily's portrait in the hero |
+| `banner.jpg` | Classroom strip under "About me"; also the social sharing image |
 | `profile.pdf` | One-page teacher profile, linked from the Downloads section |
 | `grab-bag-sample.pdf` | Grab bag sample, linked from the Downloads section (add when ready) |
 
 ## Swap the photo
 
-Replace `photo.png` with a new file of the same name. A portrait shape works best, roughly 3:4 (for example 600 x 800 pixels). A warm, friendly head-and-shoulders photo against a plain background looks best. Keep the file under about 300 KB so the page loads quickly.
+Replace `photo.jpg` with a new file of the same name. A portrait shape works best, roughly 3:4 (for example 600 x 800 pixels). A warm, friendly head-and-shoulders photo against a plain background looks best. Keep the file under about 300 KB so the page loads quickly.
 
-To swap the classroom strip, replace `banner.png` (wide, about 1600 x 600). It is also the preview image when the link is shared, so choose something bright and clear.
+To swap the classroom strip, replace `banner.jpg` (wide, about 1600 x 600). It is also the preview image when the link is shared, so choose something bright and clear.
 
 ## Edit the placeholders
 
