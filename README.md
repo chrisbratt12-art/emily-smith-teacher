@@ -46,6 +46,6 @@ The page follows the visitor's device setting (light or dark). To force one, add
 
 The site is served by GitHub Pages from the **main branch, root folder** (`/`) of the repository, at:
 
-https://chrisbratt12-art.github.io/emily-smith-teacher/
+https://emily-smith-teacher.pages.dev/
 
 To update it, commit the changed files to `main`. GitHub Pages rebuilds automatically, usually within a minute or two. The setting lives under the repository's Settings, then Pages, then "Deploy from a branch", Branch `main`, folder `/ (root)`.
